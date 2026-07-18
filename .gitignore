@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+statsbomb/
+*.pdf
+*.jpg
+deck/*.pptx
+data/panel.csv
